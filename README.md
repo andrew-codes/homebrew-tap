@@ -4,8 +4,11 @@ Homebrew formulae for andrew-codes tools, for macOS and Linux.
 
 ```sh
 brew tap andrew-codes/tap
+brew trust andrew-codes/tap
 brew install backroom
 ```
+
+Newer Homebrew asks you to trust a third-party tap once before it loads formulae from it, and `brew trust andrew-codes/tap` covers every formula in the tap.
 
 ## Formulae
 
