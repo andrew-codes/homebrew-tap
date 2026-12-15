@@ -2,28 +2,28 @@
 class Backroom < Formula
   desc "Define and control ephemeral local virtual machines"
   homepage "https://github.com/andrew-codes/backroom"
-  version "1.2.0"
+  version "1.2.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/andrew-codes/backroom/releases/download/v1.2.0/backroom_1.2.0_darwin_arm64.tar.gz"
-      sha256 "629027ac08a26d3b3a54cec704e022bca9743ec09fcd9ed0aafed88899f15122"
+      url "https://github.com/andrew-codes/backroom/releases/download/v1.2.1/backroom_1.2.1_darwin_arm64.tar.gz"
+      sha256 "a4c0fe22914b64906f63c2691ae490434f2003b02832d90c1bdd90bd62c23207"
     end
     on_intel do
-      url "https://github.com/andrew-codes/backroom/releases/download/v1.2.0/backroom_1.2.0_darwin_amd64.tar.gz"
-      sha256 "729ee17a9d342588819fd649052a59f0ba5c1004cb1019f2e5f7a4fd89238f01"
+      url "https://github.com/andrew-codes/backroom/releases/download/v1.2.1/backroom_1.2.1_darwin_amd64.tar.gz"
+      sha256 "4c8ff3c1d9339ef53fbbee28a3f618fbaa379c456240579301c0e60dea974a93"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/andrew-codes/backroom/releases/download/v1.2.0/backroom_1.2.0_linux_arm64.tar.gz"
-      sha256 "30b1855c8391be60d817292716d684ce420a084abf528c39b8cb86ef572474ff"
+      url "https://github.com/andrew-codes/backroom/releases/download/v1.2.1/backroom_1.2.1_linux_arm64.tar.gz"
+      sha256 "20098d11b202cfd5d551ff5f29fc60f81c7808eed556c71052279a1907539d0c"
     end
     on_intel do
-      url "https://github.com/andrew-codes/backroom/releases/download/v1.2.0/backroom_1.2.0_linux_amd64.tar.gz"
-      sha256 "aecfe501cd609b7c626efef3c25381508f2a61776a6333f44ccfa2eff92d2961"
+      url "https://github.com/andrew-codes/backroom/releases/download/v1.2.1/backroom_1.2.1_linux_amd64.tar.gz"
+      sha256 "52ff86dc724afeab3638e27eadf9cdb6e92a9296afb0ea076e03a5231582f1eb"
     end
   end
 
